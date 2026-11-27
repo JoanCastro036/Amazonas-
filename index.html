@@ -1,0 +1,422 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>C.D.F.E. Amazonas | Barrio La Carretera</title>
+  <meta name="description" content="Club Deportivo Especializado Formativo Amazonas — nacido del deporte y del entusiasmo de los moradores del barrio La Carretera. Historia, valores, plantel y galería." />
+  <meta name="theme-color" content="#0b1622" />
+  <meta property="og:title" content="C.D.F.E. Amazonas — Barrio La Carretera" />
+  <meta property="og:description" content="Una historia construida con esfuerzo, compañerismo y el orgullo de representar al barrio La Carretera." />
+  <meta property="og:image" content="./img/escudo-amazonas.png" />
+  <link rel="icon" type="image/png" href="./img/escudo-amazonas.png" />
+
+  <!-- Tipografías -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:ital,wght@0,500;0,600;0,700;0,800;0,900;1,800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+
+  <!-- Librerías (CDN) -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11.1.14/swiper-bundle.min.css" />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.css" />
+
+  <link rel="stylesheet" href="./styles.css" />
+
+  <!-- Fallback elegante para imágenes que aún no estén en ./img/ (debe cargarse antes que las imágenes) -->
+  <script>
+    function imgFallback(img) {
+      img.onerror = null;
+      var label = img.getAttribute('data-label') || 'Foto próximamente';
+      var box = document.createElement('div');
+      box.className = 'img-fallback';
+      box.setAttribute('role', 'img');
+      box.setAttribute('aria-label', label);
+      box.innerHTML = '<img src="./img/escudo-amazonas.png" alt="" onerror="this.remove()"><span>' + label + '</span><small>Agrega la imagen en ./img/</small>';
+      img.replaceWith(box);
+    }
+  </script>
+</head>
+<body>
+  <a class="skip-link" href="#contenido">Saltar al contenido</a>
+  <div class="scroll-progress" aria-hidden="true"></div>
+
+  <!-- ============ NAV ============ -->
+  <header class="nav" id="nav">
+    <div class="container nav__inner">
+      <a href="#inicio" class="nav__brand" aria-label="Amazonas — inicio">
+        <img src="./img/escudo-amazonas.png" alt="Escudo C.D.F.E. Amazonas" width="38" height="50" onerror="this.style.display='none'" />
+        <span>Amazonas<small>Barrio La Carretera</small></span>
+      </a>
+      <nav aria-label="Navegación principal">
+        <ul class="nav__links" id="navLinks">
+          <li><a href="#historia">Historia</a></li>
+          <li><a href="#hitos">Hitos</a></li>
+          <li><a href="#valores">Valores</a></li>
+          <li><a href="#plantel">Plantel</a></li>
+          <li><a href="#galeria">Galería</a></li>
+          <li><a href="#escudo">Escudo</a></li>
+        </ul>
+      </nav>
+      <button class="nav__toggle" id="navToggle" aria-label="Abrir menú" aria-expanded="false" aria-controls="navLinks">
+        <i data-lucide="menu"></i>
+      </button>
+    </div>
+  </header>
+
+  <main id="contenido">
+
+    <!-- ============ HERO ============ -->
+    <section class="hero" id="inicio">
+      <div class="hero__bg" aria-hidden="true">
+        <img src="./img/plantel-equipo.jpg" alt="" onerror="this.remove()" />
+      </div>
+      <div class="hero__stripes" aria-hidden="true"><span></span><span></span><span></span></div>
+
+      <div class="container hero__grid">
+        <div class="hero__text">
+          <p class="eyebrow" data-aos="fade-up"><i data-lucide="map-pin"></i> Barrio La Carretera</p>
+          <h1 class="hero__title" data-aos="fade-up" data-aos-delay="100">
+            <span class="hero__title-small">Club Deportivo Especializado Formativo</span>
+            <span class="hero__title-big" aria-hidden="true">Amaz<span class="star-o">★</span>nas</span>
+            <span class="sr-only">Amazonas</span>
+          </h1>
+          <p class="hero__lead" data-aos="fade-up" data-aos-delay="200">
+            Nacido del deporte y del entusiasmo de sus vecinos. Desde sus inicios, una institución para fomentar la
+            <strong>unidad</strong>, la <strong>participación</strong> y el <strong>desarrollo social, cultural y deportivo</strong> de su comunidad.
+          </p>
+          <div class="hero__cta" data-aos="fade-up" data-aos-delay="300">
+            <a href="#historia" class="btn btn--primary"><i data-lucide="book-open"></i> Conoce nuestra historia</a>
+            <a href="#plantel" class="btn btn--ghost"><i data-lucide="users"></i> Ver plantel</a>
+          </div>
+        </div>
+
+        <div class="hero__crest" data-aos="zoom-in" data-aos-delay="200">
+          <div class="crest-glow" aria-hidden="true"></div>
+          <div class="crest-ring" aria-hidden="true"></div>
+          <img src="./img/escudo-amazonas.png" alt="Escudo oficial del C.D.F.E. Amazonas: celeste, blanco y negro con una estrella" class="crest-img" data-label="Escudo Amazonas" onerror="imgFallback(this)" />
+        </div>
+      </div>
+
+      <ul class="hero__facts container" aria-label="Datos de la fundación">
+        <li data-aos="fade-up" data-aos-delay="0"><i data-lucide="trophy"></i><div><b>Origen</b><span>1.er lugar en pelota nacional</span></div></li>
+        <li data-aos="fade-up" data-aos-delay="80"><i data-lucide="vote"></i><div><b>Nombre</b><span>Elegido por votación</span></div></li>
+        <li data-aos="fade-up" data-aos-delay="160"><i data-lucide="crown"></i><div><b>1.ª presidenta</b><span>Sra. Lolita Tayupanta</span></div></li>
+        <li data-aos="fade-up" data-aos-delay="240"><i data-lucide="home"></i><div><b>Hogar</b><span>Barrio La Carretera</span></div></li>
+      </ul>
+
+      <a href="#historia" class="hero__scroll" aria-label="Bajar a la historia"><i data-lucide="chevrons-down"></i></a>
+    </section>
+
+    <!-- ============ MARQUEE ============ -->
+    <div class="marquee" aria-hidden="true">
+      <div class="marquee__track">
+        <span>Unidad</span><i>★</i><span>Amistad</span><i>★</i><span>Integración</span><i>★</i><span>Esfuerzo</span><i>★</i><span>Compañerismo</span><i>★</i><span>Orgullo barrial</span><i>★</i>
+        <span>Unidad</span><i>★</i><span>Amistad</span><i>★</i><span>Integración</span><i>★</i><span>Esfuerzo</span><i>★</i><span>Compañerismo</span><i>★</i><span>Orgullo barrial</span><i>★</i>
+      </div>
+    </div>
+
+    <!-- ============ HISTORIA ============ -->
+    <section class="section history" id="historia" aria-labelledby="historia-title">
+      <div class="container history__grid">
+        <aside class="history__aside">
+          <div class="history__sticky">
+            <p class="eyebrow eyebrow--dark" data-aos="fade-up">Nuestra historia</p>
+            <h2 class="section-title" id="historia-title" data-aos="fade-up">Historia de la fundación del Club Deportivo Especializado Formativo Amazonas.</h2>
+            <p class="history__intro" data-aos="fade-up">Nace de una iniciativa deportiva y del entusiasmo de un grupo de moradores del barrio La Carretera.</p>
+            <ol class="history__index" aria-label="Capítulos">
+              <li><a href="#cap-1" data-chapter="1"><span>01</span> El campeonato</a></li>
+              <li><a href="#cap-2" data-chapter="2"><span>02</span> La idea</a></li>
+              <li><a href="#cap-3" data-chapter="3"><span>03</span> La votación</a></li>
+              <li><a href="#cap-4" data-chapter="4"><span>04</span> El nacimiento</a></li>
+              <li><a href="#cap-5" data-chapter="5"><span>05</span> El legado</a></li>
+            </ol>
+          </div>
+        </aside>
+
+        <div class="history__chapters">
+          <article class="chapter" id="cap-1" data-aos="fade-up">
+            <div class="chapter__num">01</div>
+            <div class="chapter__icon"><i data-lucide="trophy"></i></div>
+            <h3>El campeonato</h3>
+            <p>Todo comenzó cuando un grupo de vecinos, entre ellos <mark>Alfonso Herrera</mark>, <mark>Carlos Maldonado</mark>, <mark>Humberto Rodríguez</mark> y otros moradores del sector, participaron en un campeonato de pelota nacional, logrando alcanzar el primer lugar. Como premio a su destacada participación, recibieron un trofeo.</p>
+          </article>
+
+          <article class="chapter" id="cap-2" data-aos="fade-up">
+            <div class="chapter__num">02</div>
+            <div class="chapter__icon"><i data-lucide="lightbulb"></i></div>
+            <h3>La idea</h3>
+            <p>Ante este logro y con el deseo de darle un propósito a aquel reconocimiento, surgió la idea de formar un club que representara al barrio y permitiera fortalecer la unión, la amistad y la integración de sus habitantes.</p>
+          </article>
+
+          <article class="chapter" id="cap-3" data-aos="fade-up">
+            <div class="chapter__num">03</div>
+            <div class="chapter__icon"><i data-lucide="vote"></i></div>
+            <h3>La votación</h3>
+            <p>Con este objetivo, se convocó a una reunión en la que participaron varios moradores del barrio. Durante el encuentro surgieron diferentes propuestas para dar nombre a la nueva institución, entre ellas <mark>Ecuador</mark> y <mark>Amazonas</mark>. Luego de escuchar las distintas opiniones, se realizó una votación, en la que resultó elegido el nombre Amazonas.</p>
+          </article>
+
+          <article class="chapter chapter--featured" id="cap-4" data-aos="fade-up">
+            <div class="chapter__num">04</div>
+            <div class="chapter__icon"><i data-lucide="flag"></i></div>
+            <h3>El nacimiento</h3>
+            <p>De esta manera, bajo el liderazgo y entusiasmo de sus fundadores, y siendo su primera presidenta la señora <mark>Lolita Tayupanta</mark>, nació el <strong>Club Social, Cultural y Deportivo Amazonas</strong>, una institución que surgió del deporte, pero que desde sus inicios tuvo como principal propósito fomentar la unidad, la participación y el desarrollo social, cultural y deportivo de su comunidad.</p>
+          </article>
+
+          <article class="chapter chapter--quote" id="cap-5" data-aos="fade-up">
+            <div class="chapter__num">05</div>
+            <i data-lucide="quote" class="chapter__quote-icon"></i>
+            <blockquote>
+              <p>Así comenzó una historia construida con esfuerzo, compañerismo y el orgullo de representar al barrio La Carretera.</p>
+            </blockquote>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ HITOS / TIMELINE INTERACTIVA ============ -->
+    <section class="section milestones" id="hitos" aria-labelledby="hitos-title">
+      <div class="container">
+        <header class="section-head" data-aos="fade-up">
+          <p class="eyebrow">Línea de tiempo</p>
+          <h2 class="section-title section-title--light" id="hitos-title">Del trofeo al club</h2>
+          <p class="section-sub">Recorre los hitos de la fundación. Toca cada etapa o usa las flechas.</p>
+        </header>
+
+        <div class="timeline" data-aos="fade-up">
+          <div class="timeline__rail" role="tablist" aria-label="Hitos de la fundación">
+            <div class="timeline__progress" aria-hidden="true"><span id="tlBar"></span></div>
+            <button class="timeline__step is-active" role="tab" aria-selected="true" aria-controls="tl-panel" data-step="0"><span class="dot"><i data-lucide="circle-dot"></i></span><b>Campeonato</b></button>
+            <button class="timeline__step" role="tab" aria-selected="false" aria-controls="tl-panel" data-step="1"><span class="dot"><i data-lucide="trophy"></i></span><b>Trofeo</b></button>
+            <button class="timeline__step" role="tab" aria-selected="false" aria-controls="tl-panel" data-step="2"><span class="dot"><i data-lucide="users"></i></span><b>Reunión</b></button>
+            <button class="timeline__step" role="tab" aria-selected="false" aria-controls="tl-panel" data-step="3"><span class="dot"><i data-lucide="vote"></i></span><b>Votación</b></button>
+            <button class="timeline__step" role="tab" aria-selected="false" aria-controls="tl-panel" data-step="4"><span class="dot"><i data-lucide="star"></i></span><b>Fundación</b></button>
+          </div>
+
+          <div class="timeline__panel" id="tl-panel" role="tabpanel" aria-live="polite">
+            <div class="timeline__visual" id="tlVisual"></div>
+            <div class="timeline__content">
+              <span class="timeline__kicker" id="tlKicker"></span>
+              <h3 id="tlTitle"></h3>
+              <p id="tlText"></p>
+              <div class="timeline__nav">
+                <button class="icon-btn" id="tlPrev" aria-label="Hito anterior"><i data-lucide="arrow-left"></i></button>
+                <span id="tlCount">1 / 5</span>
+                <button class="icon-btn" id="tlNext" aria-label="Hito siguiente"><i data-lucide="arrow-right"></i></button>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Votación interactiva -->
+        <div class="vote" data-aos="fade-up">
+          <div class="vote__head">
+            <h3><i data-lucide="vote"></i> La gran votación</h3>
+            <p>En la reunión de moradores surgieron varias propuestas de nombre, entre ellas dos favoritas. ¿Recuerdas cuál ganó?</p>
+          </div>
+          <div class="vote__options" id="voteOptions">
+            <button class="vote__card" data-name="Ecuador" aria-pressed="false">
+              <span class="vote__label">Propuesta</span>
+              <span class="vote__name">Ecuador</span>
+              <span class="vote__result"><i data-lucide="x"></i> No elegido</span>
+            </button>
+            <span class="vote__vs" aria-hidden="true">VS</span>
+            <button class="vote__card" data-name="Amazonas" aria-pressed="false">
+              <span class="vote__label">Propuesta</span>
+              <span class="vote__name">Amazonas</span>
+              <span class="vote__result"><i data-lucide="check"></i> ¡Elegido!</span>
+            </button>
+          </div>
+          <p class="vote__msg" id="voteMsg" aria-live="polite">Elige una opción para revelar el resultado.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ VALORES ============ -->
+    <section class="section values" id="valores" aria-labelledby="valores-title">
+      <div class="container">
+        <header class="section-head section-head--dark" data-aos="fade-up">
+          <p class="eyebrow eyebrow--dark">Lo que nos mueve</p>
+          <h2 class="section-title" id="valores-title">Social · Cultural · Deportivo</h2>
+          <p class="section-sub section-sub--dark">Surgimos del deporte, pero nuestro propósito siempre fue más grande que una cancha: el barrio La Carretera.</p>
+        </header>
+
+        <div class="values__grid">
+          <article class="value-card" data-aos="fade-up" data-aos-delay="0">
+            <div class="value-card__icon"><i data-lucide="heart-handshake"></i></div>
+            <span class="value-card__tag">Social</span>
+            <h3>Unión entre vecinos</h3>
+            <p>Un club pensado para fortalecer la unión, la amistad y la integración de los habitantes del barrio.</p>
+          </article>
+          <article class="value-card value-card--accent" data-aos="fade-up" data-aos-delay="100">
+            <div class="value-card__icon"><i data-lucide="drama"></i></div>
+            <span class="value-card__tag">Cultural</span>
+            <h3>Identidad barrial</h3>
+            <p>Representar con orgullo al barrio La Carretera y mantener viva la memoria de quienes lo hicieron posible.</p>
+          </article>
+          <article class="value-card" data-aos="fade-up" data-aos-delay="200">
+            <div class="value-card__icon"><i data-lucide="volleyball"></i></div>
+            <span class="value-card__tag">Deportivo</span>
+            <h3>Formación integral</h3>
+            <p>Del campeonato de pelota nacional a las escuelas formativas: el deporte como camino de crecimiento.</p>
+          </article>
+        </div>
+
+        <ul class="pillars" data-aos="fade-up">
+          <li><i data-lucide="link"></i><b>Unidad</b></li>
+          <li><i data-lucide="hand"></i><b>Participación</b></li>
+          <li><i data-lucide="sprout"></i><b>Desarrollo</b></li>
+          <li><i data-lucide="flame"></i><b>Esfuerzo</b></li>
+          <li><i data-lucide="smile"></i><b>Compañerismo</b></li>
+          <li><i data-lucide="medal"></i><b>Orgullo</b></li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ============ PLANTEL (CARRUSEL PRINCIPAL) ============ -->
+    <section class="section squad" id="plantel" aria-labelledby="plantel-title">
+      <div class="container">
+        <header class="section-head" data-aos="fade-up">
+          <p class="eyebrow">Celeste y blanco</p>
+          <h2 class="section-title section-title--light" id="plantel-title">Nuestro plantel</h2>
+          <p class="section-sub">Generaciones que defienden la misma camiseta, dentro y fuera de la cancha.</p>
+        </header>
+      </div>
+
+      <div class="squad__slider" data-aos="fade-up">
+        <div class="swiper squad-swiper">
+          <div class="swiper-wrapper">
+            <figure class="swiper-slide squad-slide">
+              <img src="./img/plantel-equipo.jpg" alt="Plantel del Amazonas con uniforme celeste y blanco junto a su cuerpo técnico y acompañantes en la cancha" data-label="Primer equipo" onerror="imgFallback(this)" />
+              <figcaption><span class="tag">Primer equipo</span><h3>Plantel y acompañantes</h3><p>Jugadores, cuerpo técnico y barra, unidos bajo los colores del club.</p></figcaption>
+            </figure>
+            <figure class="swiper-slide squad-slide">
+              <img src="./img/galeria-1.jpg" alt="Equipo juvenil del Amazonas posando en la cancha junto a dirigentes del club" data-label="Juveniles" loading="lazy" onerror="imgFallback(this)" />
+              <figcaption><span class="tag">Juveniles</span><h3>La nueva generación</h3><p>Jóvenes del barrio acompañados por dirigentes y colaboradores del club.</p></figcaption>
+            </figure>
+            <figure class="swiper-slide squad-slide">
+              <img src="./img/galeria-2.jpg" alt="Equipo sénior del Amazonas con camisetas celestes y el volcán de fondo" data-label="Sénior" loading="lazy" onerror="imgFallback(this)" />
+              <figcaption><span class="tag">Sénior</span><h3>La experiencia</h3><p>La categoría de mayor trayectoria, con la palabra AMAZONAS en el pecho.</p></figcaption>
+            </figure>
+            <figure class="swiper-slide squad-slide">
+              <img src="./img/galeria-3.jpg" alt="Jugadores del Amazonas con medallas, trofeo y la bandera celeste y blanca del club" data-label="Campeones" loading="lazy" onerror="imgFallback(this)" />
+              <figcaption><span class="tag">Campeones</span><h3>Trofeo y bandera</h3><p>Celebrando un título con la bandera celeste y blanca del club.</p></figcaption>
+            </figure>
+            <figure class="swiper-slide squad-slide">
+              <img src="./img/plantel-2.jpg" alt="Espacio para otra foto del plantel" data-label="Más fotos del plantel" loading="lazy" onerror="imgFallback(this)" />
+              <figcaption><span class="tag">Próximamente</span><h3>Tu foto aquí</h3><p>Agrega <code>./img/plantel-2.jpg</code> para completar este espacio.</p></figcaption>
+            </figure>
+          </div>
+          <div class="squad-swiper__ui container">
+            <div class="swiper-pagination squad-pagination"></div>
+            <div class="squad-arrows">
+              <button class="icon-btn squad-prev" aria-label="Foto anterior"><i data-lucide="arrow-left"></i></button>
+              <button class="icon-btn squad-next" aria-label="Foto siguiente"><i data-lucide="arrow-right"></i></button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ FORMATIVAS / GALERÍA (CARRUSEL 2) ============ -->
+    <section class="section gallery" id="galeria" aria-labelledby="galeria-title">
+      <div class="container gallery__head">
+        <header class="section-head section-head--dark section-head--left" data-aos="fade-up">
+          <p class="eyebrow eyebrow--dark">Especializado Formativo</p>
+          <h2 class="section-title" id="galeria-title">Momentos del club</h2>
+          <p class="section-sub section-sub--dark">Semilleros, medallas, diplomas y trofeos: la formación de nuevos deportistas también es parte de nuestra historia. Toca una foto para ampliarla.</p>
+        </header>
+        <div class="gallery__arrows" data-aos="fade-up">
+          <button class="icon-btn icon-btn--dark gal-prev" aria-label="Anterior"><i data-lucide="arrow-left"></i></button>
+          <button class="icon-btn icon-btn--dark gal-next" aria-label="Siguiente"><i data-lucide="arrow-right"></i></button>
+        </div>
+      </div>
+
+      <div class="swiper gallery-swiper" data-aos="fade-up">
+        <div class="swiper-wrapper">
+          <figure class="swiper-slide gal-card"><button class="gal-card__btn" aria-label="Ampliar: Juveniles con la bandera del club"><img src="./img/galeria-4.jpg" alt="Juveniles del Amazonas sosteniendo la bandera celeste y blanca con la estrella" data-label="Galería 4" loading="lazy" onerror="imgFallback(this)" /></button><figcaption>Juveniles con la bandera</figcaption></figure>
+          <figure class="swiper-slide gal-card"><button class="gal-card__btn" aria-label="Ampliar: Formativas con diplomas y trofeo"><img src="./img/galeria-5.jpg" alt="Niños de las formativas del Amazonas con medallas, diplomas y un trofeo dorado" data-label="Galería 5" loading="lazy" onerror="imgFallback(this)" /></button><figcaption>Medallas, diplomas y trofeo</figcaption></figure>
+          <figure class="swiper-slide gal-card"><button class="gal-card__btn" aria-label="Ampliar: Semillero premiado"><img src="./img/galeria-6.jpg" alt="Los más pequeños del Amazonas recibiendo medallas en un coliseo" data-label="Galería 6" loading="lazy" onerror="imgFallback(this)" /></button><figcaption>El semillero, premiado</figcaption></figure>
+          <figure class="swiper-slide gal-card"><button class="gal-card__btn" aria-label="Ampliar: Equipo formativo en el coliseo"><img src="./img/galeria-7.jpg" alt="Equipo infantil del Amazonas junto a su entrenadora en un coliseo" data-label="Galería 7" loading="lazy" onerror="imgFallback(this)" /></button><figcaption>Formativas en el coliseo</figcaption></figure>
+          <figure class="swiper-slide gal-card"><button class="gal-card__btn" aria-label="Ampliar: Dos trofeos para el Amazonas"><img src="./img/galeria-8.jpg" alt="Dos niños junto a dos trofeos dorados frente a un arco" data-label="Galería 8" loading="lazy" onerror="imgFallback(this)" /></button><figcaption>Doble trofeo</figcaption></figure>
+          <figure class="swiper-slide gal-card"><button class="gal-card__btn" aria-label="Ampliar: Primer equipo"><img src="./img/plantel-equipo.jpg" alt="Plantel del Amazonas en la cancha" data-label="Plantel" loading="lazy" onerror="imgFallback(this)" /></button><figcaption>Primer equipo</figcaption></figure>
+          <figure class="swiper-slide gal-card"><button class="gal-card__btn" aria-label="Ampliar: Galería 9"><img src="./img/galeria-9.jpg" alt="Momento del club Amazonas" data-label="Galería 9" loading="lazy" onerror="imgFallback(this)" /></button><figcaption>Próximamente</figcaption></figure>
+          <figure class="swiper-slide gal-card"><button class="gal-card__btn" aria-label="Ampliar: Galería 10"><img src="./img/galeria-10.jpg" alt="Momento del club Amazonas" data-label="Galería 10" loading="lazy" onerror="imgFallback(this)" /></button><figcaption>Próximamente</figcaption></figure>
+        </div>
+        <div class="swiper-scrollbar gallery-scrollbar"></div>
+      </div>
+    </section>
+
+    <!-- ============ ESCUDO INTERACTIVO ============ -->
+    <section class="section crest" id="escudo" aria-labelledby="escudo-title">
+      <div class="container crest__grid">
+        <div class="crest__figure" data-aos="zoom-in">
+          <div class="crest__tilt" id="crestTilt">
+            <img src="./img/escudo-amazonas.png" alt="Escudo del C.D.F.E. Amazonas" data-label="Escudo Amazonas" onerror="imgFallback(this)" />
+            <button class="hotspot" style="top:3%;left:50%" data-spot="0" aria-label="Siglas y nombre"><span>1</span></button>
+            <button class="hotspot" style="top:43%;left:22%" data-spot="1" aria-label="Franjas celestes y blancas"><span>2</span></button>
+            <button class="hotspot" style="top:46%;left:68%" data-spot="2" aria-label="La estrella"><span>3</span></button>
+            <button class="hotspot" style="top:86%;left:50%" data-spot="3" aria-label="El contorno"><span>4</span></button>
+          </div>
+        </div>
+        <div class="crest__info" data-aos="fade-up">
+          <p class="eyebrow">Identidad</p>
+          <h2 class="section-title section-title--light" id="escudo-title">Nuestro escudo</h2>
+          <p class="section-sub">Explora el emblema que llevamos en el pecho. Toca los puntos numerados.</p>
+          <ul class="crest__list" id="crestList">
+            <li class="is-active" data-spot="0"><span>1</span><div><b>C.D.F.E. Amazonas</b><p>Las siglas y el nombre elegido por votación de los moradores del barrio.</p></div></li>
+            <li data-spot="1"><span>2</span><div><b>Celeste y blanco</b><p>Los colores que identifican al club en cada camiseta, bandera y tribuna.</p></div></li>
+            <li data-spot="2"><span>3</span><div><b>La estrella</b><p>En el centro del emblema, el punto de encuentro de toda la familia amazonense.</p></div></li>
+            <li data-spot="3"><span>4</span><div><b>El contorno</b><p>Un escudo firme en negro y blanco que protege lo que somos: barrio, unión y deporte.</p></div></li>
+          </ul>
+          <div class="palette" aria-label="Paleta de colores del club">
+            <span style="--c:#4fc3f0" title="Celeste">Celeste</span>
+            <span style="--c:#ffffff" title="Blanco">Blanco</span>
+            <span style="--c:#0b0f14" title="Negro">Negro</span>
+            <span style="--c:#d4a537" title="Dorado">Dorado</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ============ FOOTER ============ -->
+  <footer class="footer">
+    <div class="container footer__grid">
+      <div class="footer__brand">
+        <img src="./img/escudo-amazonas.png" alt="Escudo Amazonas" width="64" height="84" onerror="this.style.display='none'" />
+        <div>
+          <strong>Club Deportivo Especializado Formativo Amazonas</strong>
+          <span>Originalmente Club Social, Cultural y Deportivo Amazonas</span>
+          <span><i data-lucide="map-pin"></i> Barrio La Carretera</span>
+        </div>
+      </div>
+      <nav class="footer__links" aria-label="Enlaces del pie">
+        <a href="#historia">Historia</a>
+        <a href="#hitos">Hitos</a>
+        <a href="#valores">Valores</a>
+        <a href="#plantel">Plantel</a>
+        <a href="#galeria">Galería</a>
+      </nav>
+    </div>
+    <div class="container footer__bottom">
+      <p>© <span id="year"></span> C.D.F.E. Amazonas · Desarrollador: <strong class="footer__dev">Joan Castro</strong></p>
+      <a href="#inicio" class="footer__top" aria-label="Volver arriba"><i data-lucide="arrow-up"></i></a>
+    </div>
+  </footer>
+
+  <!-- Lightbox -->
+  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Imagen ampliada" hidden>
+    <button class="lightbox__close icon-btn" id="lbClose" aria-label="Cerrar"><i data-lucide="x"></i></button>
+    <button class="lightbox__nav lightbox__prev icon-btn" id="lbPrev" aria-label="Anterior"><i data-lucide="chevron-left"></i></button>
+    <figure><img id="lbImg" src="" alt="" /><figcaption id="lbCap"></figcaption></figure>
+    <button class="lightbox__nav lightbox__next icon-btn" id="lbNext" aria-label="Siguiente"><i data-lucide="chevron-right"></i></button>
+  </div>
+
+  <!-- Scripts (CDN) -->
+  <script src="https://cdn.jsdelivr.net/npm/swiper@11.1.14/swiper-bundle.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/lucide@0.460.0/dist/umd/lucide.min.js"></script>
+  <script src="./script.js"></script>
+</body>
+</html>

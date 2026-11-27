@@ -1,0 +1,18 @@
+# Configuración local del editor/herramientas
+.claude/
+
+# Fotos originales sin renombrar (duplicados; la web usa las versiones renombradas)
+img/WhatsApp Image*.jpeg
+img/cascsa.jpeg
+img/htrhtr.jpeg
+img/qer.jpeg
+img/sac.jpeg
+img/sacsacsac.jpeg
+img/scascsa.jpeg
+img/sdfwer.jpeg
+img/uyttyu.jpeg
+img/xcvb.jpeg
+
+# Sistema
+Thumbs.db
+.DS_Store
