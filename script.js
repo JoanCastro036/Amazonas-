@@ -182,7 +182,7 @@
 
   /* ---------- Carruseles (Swiper) ---------- */
   if (window.Swiper) {
-    new Swiper('.squad-swiper', {
+    const squadSwiper = new Swiper('.squad-swiper', {
       slidesPerView: 1.08,
       spaceBetween: 14,
       centeredSlides: true,
@@ -200,7 +200,7 @@
       }
     });
 
-    new Swiper('.gallery-swiper', {
+    const gallerySwiper = new Swiper('.gallery-swiper', {
       slidesPerView: 'auto',
       spaceBetween: 18,
       speed: 600,
@@ -210,6 +210,13 @@
       keyboard: { enabled: true },
       scrollbar: { el: '.gallery-scrollbar', draggable: true },
       navigation: { prevEl: '.gal-prev', nextEl: '.gal-next' }
+    });
+
+    // Si una foto no existe, su diapositiva se elimina y los carruseles se recalculan
+    document.addEventListener('amazonas:slide-removed', () => {
+      if (squadSwiper.params.loop) { squadSwiper.loopDestroy(); squadSwiper.update(); squadSwiper.loopCreate(); }
+      squadSwiper.update();
+      gallerySwiper.update();
     });
   }
 

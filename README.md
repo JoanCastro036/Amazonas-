@@ -23,8 +23,7 @@ Abrir `http://localhost:5500`.
 
 ## Agregar fotos
 
-Copia nuevas imágenes en `img/` con estos nombres y aparecerán automáticamente:
-`plantel-2.jpg`, `galeria-9.jpg`, `galeria-10.jpg`. Si una imagen falta, se muestra un marcador con el escudo.
+Copia la imagen en `img/` y duplica una diapositiva existente en `index.html` (`squad-slide` para el plantel o `gal-card` para la galería) cambiando la ruta, el `alt` y el texto. Si una foto referenciada no existe, su diapositiva se oculta automáticamente.
 
 ## Publicar con GitHub Pages
 

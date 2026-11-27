@@ -26,6 +26,12 @@
   <script>
     function imgFallback(img) {
       img.onerror = null;
+      var slide = img.closest('.swiper-slide');
+      if (slide) {
+        slide.remove();
+        document.dispatchEvent(new Event('amazonas:slide-removed'));
+        return;
+      }
       var label = img.getAttribute('data-label') || 'Foto próximamente';
       var box = document.createElement('div');
       box.className = 'img-fallback';
@@ -301,10 +307,6 @@
               <img src="./img/galeria-3.jpg" alt="Jugadores del Amazonas con medallas, trofeo y la bandera celeste y blanca del club" data-label="Campeones" loading="lazy" onerror="imgFallback(this)" />
               <figcaption><span class="tag">Campeones</span><h3>Trofeo y bandera</h3><p>Celebrando un título con la bandera celeste y blanca del club.</p></figcaption>
             </figure>
-            <figure class="swiper-slide squad-slide">
-              <img src="./img/plantel-2.jpg" alt="Espacio para otra foto del plantel" data-label="Más fotos del plantel" loading="lazy" onerror="imgFallback(this)" />
-              <figcaption><span class="tag">Próximamente</span><h3>Tu foto aquí</h3><p>Agrega <code>./img/plantel-2.jpg</code> para completar este espacio.</p></figcaption>
-            </figure>
           </div>
           <div class="squad-swiper__ui container">
             <div class="swiper-pagination squad-pagination"></div>
@@ -339,8 +341,6 @@
           <figure class="swiper-slide gal-card"><button class="gal-card__btn" aria-label="Ampliar: Equipo formativo en el coliseo"><img src="./img/galeria-7.jpg" alt="Equipo infantil del Amazonas junto a su entrenadora en un coliseo" data-label="Galería 7" loading="lazy" onerror="imgFallback(this)" /></button><figcaption>Formativas en el coliseo</figcaption></figure>
           <figure class="swiper-slide gal-card"><button class="gal-card__btn" aria-label="Ampliar: Dos trofeos para el Amazonas"><img src="./img/galeria-8.jpg" alt="Dos niños junto a dos trofeos dorados frente a un arco" data-label="Galería 8" loading="lazy" onerror="imgFallback(this)" /></button><figcaption>Doble trofeo</figcaption></figure>
           <figure class="swiper-slide gal-card"><button class="gal-card__btn" aria-label="Ampliar: Primer equipo"><img src="./img/plantel-equipo.jpg" alt="Plantel del Amazonas en la cancha" data-label="Plantel" loading="lazy" onerror="imgFallback(this)" /></button><figcaption>Primer equipo</figcaption></figure>
-          <figure class="swiper-slide gal-card"><button class="gal-card__btn" aria-label="Ampliar: Galería 9"><img src="./img/galeria-9.jpg" alt="Momento del club Amazonas" data-label="Galería 9" loading="lazy" onerror="imgFallback(this)" /></button><figcaption>Próximamente</figcaption></figure>
-          <figure class="swiper-slide gal-card"><button class="gal-card__btn" aria-label="Ampliar: Galería 10"><img src="./img/galeria-10.jpg" alt="Momento del club Amazonas" data-label="Galería 10" loading="lazy" onerror="imgFallback(this)" /></button><figcaption>Próximamente</figcaption></figure>
         </div>
         <div class="swiper-scrollbar gallery-scrollbar"></div>
       </div>

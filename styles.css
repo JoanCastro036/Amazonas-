@@ -125,7 +125,7 @@ svg.lucide { width: 1.15em; height: 1.15em; stroke-width: 2; flex-shrink: 0; }
     linear-gradient(160deg, var(--ink-800), var(--ink-900));
   color: var(--white);
 }
-.img-fallback img { width: 64px; opacity: .85; filter: drop-shadow(0 6px 16px rgba(0,0,0,.4)); }
+.img-fallback img { width: 64px !important; height: auto !important; object-fit: contain !important; transform: none !important; opacity: .85; filter: drop-shadow(0 6px 16px rgba(0,0,0,.4)); }
 .img-fallback span { font-family: var(--f-display); font-size: 1.4rem; font-weight: 700; text-transform: uppercase; letter-spacing: .06em; }
 .img-fallback small { color: var(--gray-400); font-size: .8rem; }
 
